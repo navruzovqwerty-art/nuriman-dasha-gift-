@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Для Даши",
+      "hasCanvas": false,
+      "bodyTextLen": 2065,
+      "bodyTextHash": "397466487663456ee81f322cb9bf7854fdfec2a6e0a849c4d15c9e3c4dd220f4",
+      "bodyTextPrefix": "НОВЫЙ ГОД · ТОЛЬКО ДЛЯ ТЕБЯ Даша пять сантиметров роста. и очень",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Для Даши",
+      "hasCanvas": false,
+      "bodyTextLen": 2065,
+      "bodyTextHash": "397466487663456ee81f322cb9bf7854fdfec2a6e0a849c4d15c9e3c4dd220f4",
+      "bodyTextPrefix": "НОВЫЙ ГОД · ТОЛЬКО ДЛЯ ТЕБЯ Даша пять сантиметров роста. и очень",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
